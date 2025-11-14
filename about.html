@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lemon&family=Linden+Hill:ital@0;1&family=Smooch+Sans&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+  <header class="top-header">
+    <h1>MY PORTFOLIO</h1>
+    <nav class="site-nav">
+      <button class="nav-toggle" aria-controls="main-nav" aria-expanded="false">
+  <svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M3 6h18M3 12h18M3 18h18"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+  </svg>
+</button>
+
+<ul id="main-nav">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="contact.html">CONTACT</a></li>
+  </ul>
+</nav>
+
+  </header>
+  
+  <main class="main-section grid-container">
+    <div class="profile">
+      <img src="profile.png" alt="My Photo">
+    </div>
+    <div class="intro">
+      <h1>About Me</h1>
+      <p>Hi! I’m Alexa Josh H. Sales, I like discovering new things that inspire me, whether it’s music, art, or anything cute and fun. I’m the kind of person who enjoys quiet moments but also loves laughing with friends. I always do my best in everything I work on — and I believe that even small efforts can make something truly meaningful.</p>
+    </div>
+  </main>
+
+</body>
+</html>
+
+<script>
+  function toggleMenu() {
+    const menu =
+    document.getElementByld("menuList");
+    menu.classList.toggle("active");
+  }
+</script>
